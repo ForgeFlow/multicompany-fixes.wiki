@@ -17,10 +17,10 @@ So, as a summary, the system must:
 ***The technical approach***
 We have been analyzing the current status of multi-company in Odoo, and here are the high-level areas that in our opinion need addressing:
 
-1. **Security rules**. A user should be able to display all the data for the companies he is allowed to operate on, not on the basis of the current company.
+1. **Security rules**: A user should be able to display all the data for the companies he is allowed to operate on, not on the basis of the current company.
 2. **Provide correct domain information**: If you create an invoice, for company A, obviously you should not be see or be able to select a tax from company B.
-3. **Company-wise consistent processes**: e.g. same company in lead->sale order->picking->invoice->payment
-4. **Company-wise consistency of the relational data model**. You cannot change the company of a journal, if it would introduce an inconsistency with the company of the invoices that the journal is assigned to.
+3. **Company-wise consistent processes**: e.g. same company in lead→sale order→picking→invoice→payment.
+4. **Company-wise consistency of the relational data model**: You cannot change the company of a journal, if it would introduce an inconsistency with the company of the invoices that the journal is assigned to.
 
 Odoo needs a system of checking to ensure that Odoo develops but with multi-company in mind. 
 
