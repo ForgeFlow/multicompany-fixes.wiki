@@ -1,4 +1,4 @@
- **Description of the issue/feature this PR addresses:**
+- **Description of the issue/feature this PR addresses:**
 
 ***The business requirement***
 We are currently engaged in a project where a company needs to operate simultaneously on various companies. Employees operate across the multiple companies, and want to access fast to data relevant to their job role, irrespective of the company that this data belongs to. Users expect that the company is derived in the flow correctly, possibly from other organizational elements (e.g. sales team, warehouse,...).
