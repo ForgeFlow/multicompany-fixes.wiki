@@ -12,7 +12,7 @@ By the way, this is how SAP has worked forever, and users loved that (well, just
 
 So, as a summary, the system must:
 * Quickly provide all data that is relevant to a user, regardless of the company (as long as he has permissions for that company).
-* The overall business process must be inherently consistent company-wise (e.g. same company in lead->sale order->picking->invoice->payment), 
+* The overall business process must be inherently consistent company-wise (e.g. same company in lead→sale order→picking→invoice→payment), 
 
 ***The technical approach***
 We have been analyzing the current status of multi-company in Odoo, and here are the high-level areas that in our opinion need addressing:
