@@ -25,6 +25,6 @@ We have been analyzing the current status of multi-company in Odoo, and here are
 Odoo needs a system of checking to ensure that Odoo develops but with multi-company in mind. 
 
 ***Current solution (WIP)***
-We have been working in this issue for some time in v10 (you can view our work in https://github.com/Eficent/multicompany-fixes/tree/10.0) that attempt to address for now points 2, 3 and 4. For example, we have an approach in property fields, that allows the user to maintain the property fields without need to change the company.
+We have been working in this issue for some time in v10 (you can view our work in https://github.com/Eficent/multicompany-fixes/tree/10.0) that attempts to address for now points 2, 3 and 4. For example, we have in that branch an approach in property fields, that allows the user to maintain the property fields without need to change the company.
 
 While addressing this, we realized that there exists some generic patterns that could be reduced and simplified by adding few methods in the base, and thus a lot of work would be saved.
